@@ -23,6 +23,13 @@ Automates GitHub issue triage and resolution by analyzing open issues, planning 
 npx skills add google-labs-code/jules-skills --skill automate-github-issues --global
 ```
 
+### jules-delegator
+Delegates complex, multi-file coding tasks to a Jules session after a confirmation step, with risk-based supervision (autonomous for low risk, plan review for medium and high risk) and an optional Pull Request.
+
+```bash
+npx skills add google-labs-code/jules-skills --skill jules-delegator --global
+```
+
 ## Repository Structure
 
 Every directory within `skills/` follows a standardized structure to ensure the AI agent has everything it needs to perform "few-shot" learning and automated quality checks.
